@@ -1,0 +1,6 @@
+{
+  "name": "Pediatric Maintenance Fluid Calculator",
+  "description": "Evidence-based pediatric fluid calculator (Holliday-Segar) for isotonic maintenance (Na 136 mEq/L) designed for pediatric healthcare professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
